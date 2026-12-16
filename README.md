@@ -10,5 +10,3 @@ Related repos:
 - [workday-integration-patterns](https://github.com/krishnafitech/workday-integration-patterns)
 - [finance-data-architecture](https://github.com/krishnafitech/finance-data-architecture)
 - [Workday](https://github.com/krishnafitech/Workday)
-
-Blog: [financeaidata.com](https://financeaidata.com/)
