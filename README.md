@@ -10,3 +10,7 @@ Related repos:
 - [workday-integration-patterns](https://github.com/krishnafitech/workday-integration-patterns)
 - [finance-data-architecture](https://github.com/krishnafitech/finance-data-architecture)
 - [Workday](https://github.com/krishnafitech/Workday)
+
+## License
+
+MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
